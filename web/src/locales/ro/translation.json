@@ -243,6 +243,11 @@
   "PIP": "Imagine-în-Imagine",
   "Play": "Redare",
   "Playlist": "Playlist",
+  "AllFiles": "Toate fișierele",
+  "ExpandAll": "Extinde tot",
+  "CollapseAll": "Restrânge tot",
+  "CopyName": "Copiază numele",
+  "CopyPath": "Copiază calea",
   "Preload": "Preîncărcare",
   "ProjectSource": "GitHub",
   "PWAGuide": {
@@ -378,6 +383,8 @@
     "UseVLC": "Solicitare pentru deschiderea videoclipului în VLC",
     "UseVLCDesktopHintPrefix": "Pe PC este necesar",
     "UseVLCHint": "Adăugați butonul VLC player la lista de conținut torrent",
+    "TrackTimecode": "Urmărire timecode",
+    "TrackTimecodeHint": "Salvați poziția de redare (timecode) în istoricul vizionărilor pentru reluarea redării în clienți precum Lampa",
     "ViewedHistoryStorage": "Istoricul vizualizărilor stocate:",
     "ViewedStorageHint": "Alegeți unde să stocați istoricul vizualizat",
     "WatchOfflineMode": "Mod vizionare offline"
